@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق الطقس | Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>المهمة 01 - تطبيق الطقس</h1>
+            <p>الأسبوع 10 — واجهة Fetch API والتخزين المحلي (localStorage)</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="weather-app">
+
+            <form id="searchForm" class="search-form">
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="اكتب اسم المدينة (مثلاً: London أو Gaza أو Tokyo)..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="searchButton">
+                    بحث
+                </button>
+
+            </form>
+
+            <div id="weatherResult" class="weather-result">
+
+                <div class="welcome-message">
+                    <div class="weather-icon">🌤️</div>
+                    <h2>مرحباً بك في تطبيق الطقس</h2>
+                    <p>اكتب اسم المدينة لمعرفة حالة الطقس الحالية.</p>
+                </div>
+
+            </div>
+
+            <section class="history-section">
+
+                <h3>عمليات البحث الأخيرة</h3>
+
+                <div id="searchHistory" class="search-history">
+                    <p class="empty-history">لا توجد عمليات بحث سابقة.</p>
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer>
+        جامعة الأقصى — تصميم وإدارة مواقع الإنترنت 1
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
